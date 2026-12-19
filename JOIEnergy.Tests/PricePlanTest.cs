@@ -45,5 +45,11 @@ namespace JOIEnergy.Tests
             Assert.Equal(40m, _pricePlan.GetPrice(new DateTime(2018, 1, 6)));
         }
 
+        [Fact]
+        public void TestGetSundayPeakTimePrice()
+        {
+            Assert.Equal(200m, _pricePlan.GetPrice(new DateTime(2018, 1, 7)));
+        }
+
     }
 }
